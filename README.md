@@ -39,6 +39,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bellingcat’s OSINT Tools](https://www.bellingcat.com/resources/) – Tools and tips used by the investigative journalism collective.
 - [IntelTechniques](https://inteltechniques.com/) – Tools and resources for private investigators and law enforcement.
 - [Maltego](https://www.maltego.com/) – Graph-based link analysis platform for intelligence and forensics.
+- [IMBA Wallet KYT & Agent API](https://api-docs.imbawallet.com/agent) – OpenAPI 3.0.3 & MIT MCP server exposing paid KYT crypto address risk screening for TRON USDT (`tron_usdt`), Ethereum (`eth`), and Bitcoin (`btc`).
 
 ## Search Engines & Indexes
 
