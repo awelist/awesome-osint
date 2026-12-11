@@ -65,6 +65,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Sentinel Hub EO Browser](https://apps.sentinel-hub.com/eo-browser) – Satellite imagery with environmental and geographic overlays.
 - [Mapillary](https://www.mapillary.com/) – Street-level imagery from users worldwide.
 - [SunCalc](https://www.suncalc.org/) – Shows sun movement and sunlight phases anywhere on Earth.
+- [Historic Aerial View](https://historicaerialview.com/) – Free viewer that compares historic aerial photos and old satellite imagery by year, 1924–2026.
 
 ## Image & Video Analysis
 
