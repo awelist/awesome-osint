@@ -51,6 +51,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Pipl](https://pipl.com/) – Commercial people search engine aggregating deep web data.
 - [BeenVerified](https://www.beenverified.com/) – Aggregated background checks and social data.
 - [Whoogle](https://github.com/benbusby/whoogle-search) – Self-hosted search engine that delivers Google results without tracking.
+- [UserSearch.com](https://usersearch.com/) – Username, email and phone research with integrated premium data; some username searches are free, while full access requires an account and premium data is paid.
 
 ## Social Media Investigation
 
