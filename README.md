@@ -45,6 +45,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Google Dorking Database](https://www.exploit-db.com/google-hacking-database) – Advanced search queries to discover vulnerable targets or hidden data.
 - [Shodan](https://www.shodan.io/) – Search engine for Internet-connected devices and open ports.
 - [Censys](https://censys.io/) – Internet scanning and analysis platform for devices, services, and certificates.
+- [The Octopus Files](https://mcp.theoctopusfiles.com/preview) – Keyword search over declassified government records, with the source PDF and page for every hit.
 
 ## People Search
 
