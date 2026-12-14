@@ -78,6 +78,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [WHOIS Lookup (ICANN)](https://lookup.icann.org/) – Official WHOIS database search.
 - [ViewDNS](https://viewdns.info/) – Tools to analyze domains, IPs, and DNS.
 - [DNSDumpster](https://dnsdumpster.com/) – Free domain research and reconnaissance tool.
+- [QuorumProof Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) - Free live passive audit of domain DMARC, SPF, DNSSEC, CAA, and RFC 9116 security.txt records.
 
 ## IP & Network Intelligence
 
