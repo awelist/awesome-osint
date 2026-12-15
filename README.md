@@ -84,6 +84,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [IPinfo](https://ipinfo.io/) – IP address lookup and geolocation.
 - [SecurityTrails](https://securitytrails.com/) – Domain, IP, and DNS information.
 - [AbuseIPDB](https://www.abuseipdb.com/) – Check if an IP has been reported for abuse.
+- [IP Lookup MCP Server](https://github.com/siopenany/just-mcps/tree/main/packages/ip-network-intelligence-mcp) – Open-source MCP server for AI agents to look up public IP and ASN records and parse User-Agent strings.
 
 ## Dark Web OSINT
 
