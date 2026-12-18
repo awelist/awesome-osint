@@ -82,6 +82,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## IP & Network Intelligence
 
 - [IPinfo](https://ipinfo.io/) – IP address lookup and geolocation.
+- [CleanIP.cc](https://cleanip.cc/) – Free, read-only network path checker for developers running local CLIs: compares browser and terminal egress, IP type, ASN, WebRTC exposure, and timezone alignment.
 - [SecurityTrails](https://securitytrails.com/) – Domain, IP, and DNS information.
 - [AbuseIPDB](https://www.abuseipdb.com/) – Check if an IP has been reported for abuse.
 
