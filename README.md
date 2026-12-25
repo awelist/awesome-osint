@@ -54,6 +54,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Social Media Investigation
 
+- [Deleted Tweets Finder](https://deletedtweetsfinder.com/) – Browser-based X (Twitter) archival lookup tool merging Wayback Machine CDX snapshots across `twitter.com`, `x.com`, and `mobile.twitter.com` with 64-bit Snowflake UTC timestamp decoding (no X login required).
 - [Social Searcher](https://www.social-searcher.com/) – Real-time search across multiple social networks.
 - [Spoonbill](https://spoonbill.io/) – Track bios and changes of Twitter profiles.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) – MIT-licensed X/Twitter OSINT toolkit for public tweet search, account triage, follower export, network mapping, watchlist monitors, and media preservation.
