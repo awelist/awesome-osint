@@ -72,6 +72,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [YouTube DataViewer (Amnesty)](https://citizenevidence.amnestyusa.org/) – Extract upload timestamps and thumbnails.
 - [InVID Toolkit](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/) – Browser extension for video verification.
 - [TinEye](https://tineye.com/) – Reverse image search to trace image origin.
+- [NoSub](https://nosubapp.com/) – Free, no-signup browser player for available Twitch and Kick VODs and clips with synced replay chat, plus a VOD availability checker (`/vod-checker`) and HLS M3U8 inspector (`/m3u8-inspector`).
 
 ## Domain & DNS Tools
 
