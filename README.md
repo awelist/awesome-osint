@@ -70,6 +70,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Image & Video Analysis
 
 - [FotoForensics](https://fotoforensics.com/) – Analyze image metadata and digital forensics.
+- [MetaOut C2PA Viewer](https://metaout.com/c2pa-viewer/) – Inspect signed C2PA Content Credentials, DigitalSourceType tags, EXIF/GPS metadata, and ComfyUI prompts locally in the browser with zero file uploads.
 - [YouTube DataViewer (Amnesty)](https://citizenevidence.amnestyusa.org/) – Extract upload timestamps and thumbnails.
 - [InVID Toolkit](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/) – Browser extension for video verification.
 - [TinEye](https://tineye.com/) – Reverse image search to trace image origin.
