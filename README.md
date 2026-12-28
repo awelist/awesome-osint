@@ -39,6 +39,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bellingcat’s OSINT Tools](https://www.bellingcat.com/resources/) – Tools and tips used by the investigative journalism collective.
 - [IntelTechniques](https://inteltechniques.com/) – Tools and resources for private investigators and law enforcement.
 - [Maltego](https://www.maltego.com/) – Graph-based link analysis platform for intelligence and forensics.
+- [India Election Results Open Data (ChunavUpdate.com)](https://chunavupdate.com/en/open-data/) – 107 CC BY 4.0 JSON datasets and CSV tables from official ECI & SEC records (1951–2026), with [GitHub](https://github.com/chunavupdate/india-election-results-open-data), [Zenodo DOI](https://doi.org/10.5281/zenodo.25494139), and [Figshare DOI](https://doi.org/10.6084/m9.figshare.35501458).
 
 ## Search Engines & Indexes
 
