@@ -1,41 +1,110 @@
-doc "Awesome Name" {
+doc "Awesome OSINT" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1010386260.svg)](https://doi.org/10.5281/zenodo.19680802) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of high-quality open-source intelligence (OSINT) tools, resources, and techniques for investigations, journalism, cybersecurity, and more.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | OSINT (Open Source Intelligence) involves collecting and analyzing publicly available data to support research, threat analysis, verification, and accountability. This list is valuable for journalists, security professionals, investigators, researchers, and activists.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General OSINT Resources" {
+    | - [OSINT Framework](https://osintframework.com/) – Comprehensive index of tools categorized by target (e.g., email, social networks).
+    | - [Bellingcat’s OSINT Tools](https://www.bellingcat.com/resources/) – Tools and tips used by the investigative journalism collective.
+    | - [IntelTechniques](https://inteltechniques.com/) – Tools and resources for private investigators and law enforcement.
+    | - [Maltego](https://www.maltego.com/) – Graph-based link analysis platform for intelligence and forensics.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Search Engines & Indexes" {
+    | - [Google Dorking Database](https://www.exploit-db.com/google-hacking-database) – Advanced search queries to discover vulnerable targets or hidden data.
+    | - [Shodan](https://www.shodan.io/) – Search engine for Internet-connected devices and open ports.
+    | - [Censys](https://censys.io/) – Internet scanning and analysis platform for devices, services, and certificates.
+    | - [The Octopus Files](https://mcp.theoctopusfiles.com/preview) – Keyword search over declassified government records, with the source PDF and page for every hit.
+  }
+
+  section "People Search" {
+    | - [Pipl](https://pipl.com/) – Commercial people search engine aggregating deep web data.
+    | - [BeenVerified](https://www.beenverified.com/) – Aggregated background checks and social data.
+    | - [Whoogle](https://github.com/benbusby/whoogle-search) – Self-hosted search engine that delivers Google results without tracking.
+  }
+
+  section "Social Media Investigation" {
+    | - [Social Searcher](https://www.social-searcher.com/) – Real-time search across multiple social networks.
+    | - [Spoonbill](https://spoonbill.io/) – Track bios and changes of Twitter profiles.
+    | - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) – MIT-licensed X/Twitter OSINT toolkit for public tweet search, account triage, follower export, network mapping, watchlist monitors, and media preservation.
+    | - [Smihub / Dumpor (Instagram)](https://dumpor.com/) – View and download public Instagram stories and posts anonymously.
+  }
+
+  section "Geolocation & Maps" {
+    | - [Google Earth](https://earth.google.com/) – High-resolution satellite imagery and street-level visuals.
+    | - [Sentinel Hub EO Browser](https://apps.sentinel-hub.com/eo-browser) – Satellite imagery with environmental and geographic overlays.
+    | - [Mapillary](https://www.mapillary.com/) – Street-level imagery from users worldwide.
+    | - [SunCalc](https://www.suncalc.org/) – Shows sun movement and sunlight phases anywhere on Earth.
+  }
+
+  section "Image & Video Analysis" {
+    | - [FotoForensics](https://fotoforensics.com/) – Analyze image metadata and digital forensics.
+    | - [YouTube DataViewer (Amnesty)](https://citizenevidence.amnestyusa.org/) – Extract upload timestamps and thumbnails.
+    | - [InVID Toolkit](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/) – Browser extension for video verification.
+    | - [TinEye](https://tineye.com/) – Reverse image search to trace image origin.
+  }
+
+  section "Domain & DNS Tools" {
+    | - [WHOIS Lookup (ICANN)](https://lookup.icann.org/) – Official WHOIS database search.
+    | - [ViewDNS](https://viewdns.info/) – Tools to analyze domains, IPs, and DNS.
+    | - [DNSDumpster](https://dnsdumpster.com/) – Free domain research and reconnaissance tool.
+  }
+
+  section "IP & Network Intelligence" {
+    | - [IPinfo](https://ipinfo.io/) – IP address lookup and geolocation.
+    | - [SecurityTrails](https://securitytrails.com/) – Domain, IP, and DNS information.
+    | - [AbuseIPDB](https://www.abuseipdb.com/) – Check if an IP has been reported for abuse.
+    | - [IP Lookup MCP Server](https://github.com/siopenany/just-mcps/tree/main/packages/ip-network-intelligence-mcp) – Open-source MCP server for AI agents to look up public IP and ASN records and parse User-Agent strings.
+  }
+
+  section "Dark Web OSINT" {
+    | - [Ahmia](https://ahmia.fi/) – Search engine for Tor hidden services (uses clearnet).
+    | - [OnionLand](https://onionlandsearchengine.com/) – Search engine for .onion sites.
+    | - [Tor Project](https://www.torproject.org/) – Software for accessing the Tor network safely and anonymously.
+  }
+
+  section "OSINT Automation" {
+    | - [SpiderFoot](https://www.spiderfoot.net/) – OSINT automation platform with over 200 modules.
+    | - [Recon-ng](https://github.com/lanmaster53/recon-ng) – Web reconnaissance framework written in Python.
+    | - [Metagoofil](https://github.com/laramies/metagoofil) – Extract metadata from public documents.
+    | - [GHunt](https://github.com/mxrch/GHunt) – Investigate Google accounts and services using public info.
+  }
+
+  section "Training & Guides" {
+    | - [The Hitchhiker’s Guide to OSINT](https://osint.guide/) – Comprehensive learning resource and methodology guide.
+    | - [OSINT Techniques by Michael Bazzell](https://inteltechniques.com/book1.html) – Popular book on practical techniques.
+    | - [Bellingcat’s Guide to OSINT](https://www.bellingcat.com/resources/how-tos/) – Tutorials and workflows for investigations.
+  }
+
+  section "Communities & Directories" {
+    | - [r/OSINT (Reddit)](https://www.reddit.com/r/OSINT/) – Active subreddit for sharing techniques, tools, and questions.
+    | - [Trace Labs](https://www.tracelabs.org/) – Organization using OSINT for finding missing persons.
+    | - [OSINTCurio.us](https://osintcurio.us/) – Blog and podcast by OSINT experts.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Privacy](https://github.com/brandonhimpfen/awesome-privacy)** – Tools and resources for maintaining online privacy.
+    | - **[Awesome Journalism](https://github.com/brandonhimpfen/awesome-journalism)** – Tools and platforms for investigative and digital journalism.
+    | - **[Awesome Surveillance](https://github.com/brandonhimpfen/awesome-surveillance)** – Projects and information related to surveillance and counter-surveillance.
+    | - **[Awesome Threat Intelligence](https://github.com/brandonhimpfen/awesome-threat-intelligence)** – Curated list of threat intelligence resources.
   }
 
   section "Contribute" {
@@ -45,17 +114,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
