@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010386260.svg)](https://doi.org/10.5281/zenodo.19680802)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1010386260.svg)](https://doi.org/10.5281/zenodo.19680802)
 
 📌 This repository is archived with Zenodo and can be cited using the DOI above.
 
@@ -10,7 +10,7 @@
 
 OSINT (Open Source Intelligence) involves collecting and analyzing publicly available data to support research, threat analysis, verification, and accountability. This list is valuable for journalists, security professionals, investigators, researchers, and activists.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -36,6 +36,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bellingcat’s OSINT Tools](https://www.bellingcat.com/resources/) – Tools and tips used by the investigative journalism collective.
 - [IntelTechniques](https://inteltechniques.com/) – Tools and resources for private investigators and law enforcement.
 - [Maltego](https://www.maltego.com/) – Graph-based link analysis platform for intelligence and forensics.
+- [Diplomatica Factbook](https://diplomatica.io/) – Country and territory reference for OSINT research, with sourced and dated facts, a free JSON API, travel-advisory comparisons, sanctions-program summaries, and geopolitical data.
 
 ## Search Engines & Indexes
 
@@ -70,6 +71,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [YouTube DataViewer (Amnesty)](https://citizenevidence.amnestyusa.org/) – Extract upload timestamps and thumbnails.
 - [InVID Toolkit](https://www.invid-project.eu/tools-and-services/invid-verification-plugin/) – Browser extension for video verification.
 - [TinEye](https://tineye.com/) – Reverse image search to trace image origin.
+- [MetaOut C2PA Viewer](https://metaout.com/c2pa-viewer/) – Browser-local viewer for inspecting C2PA Content Credentials, EXIF/GPS metadata, and AI-generation workflows in images, with optional lossless metadata stripping.
 
 ## Domain & DNS Tools
 
@@ -111,10 +113,10 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome Privacy](https://github.com/brandonhimpfen/awesome-privacy)** – Tools and resources for maintaining online privacy.
-- **[Awesome Journalism](https://github.com/brandonhimpfen/awesome-journalism)** – Tools and platforms for investigative and digital journalism.
-- **[Awesome Surveillance](https://github.com/brandonhimpfen/awesome-surveillance)** – Projects and information related to surveillance and counter-surveillance.
-- **[Awesome Threat Intelligence](https://github.com/brandonhimpfen/awesome-threat-intelligence)** – Curated list of threat intelligence resources.
+- [Awesome Privacy](https://github.com/awelist/awesome-privacy) – Tools and resources for maintaining online privacy.
+- [Awesome Journalism](https://github.com/awelist/awesome-journalism) – Tools and platforms for investigative and digital journalism.
+- [Awesome Surveillance](https://github.com/awelist/awesome-surveillance) – Projects and information related to surveillance and counter-surveillance.
+- [Awesome Threat Intelligence](https://github.com/awelist/awesome-threat-intelligence) – Curated list of threat intelligence resources.
 
 ## Contribute
 
